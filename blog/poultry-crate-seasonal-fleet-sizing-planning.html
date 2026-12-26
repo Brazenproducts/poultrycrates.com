@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Seasonal Poultry Crate Fleet Sizing and Purchase Planning | Poultrycrates</title>
+  <meta name="description" content="Size a reusable poultry crate fleet around seasonal peaks: cycle-time math, buy-to-peak vs pooling options, lead times, storage and cost per trip metrics.">
+  <link rel="canonical" href="https://poultrycrates.com/blog/poultry-crate-seasonal-fleet-sizing-planning.html">
+  <meta property="og:title" content="Seasonal Poultry Crate Fleet Sizing and Purchase Planning">
+  <meta property="og:description" content="Size a reusable poultry crate fleet around seasonal peaks: cycle-time math, buy-to-peak vs pooling options, lead times, storage and cost per trip metrics.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://poultrycrates.com/blog/poultry-crate-seasonal-fleet-sizing-planning.html">
+  <meta property="og:image" content="https://brazenproducts.github.io/elipacko-assets/orange-box.jpg">
+  <meta property="og:image:width" content="900">
+  <meta property="og:image:height" content="600">
+  <meta property="og:site_name" content="Poultrycrates">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Seasonal Poultry Crate Fleet Sizing and Purchase Planning">
+  <meta name="twitter:description" content="Size a reusable poultry crate fleet around seasonal peaks: cycle-time math, buy-to-peak vs pooling options, lead times, storage and cost per trip metrics.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Seasonal Poultry Crate Fleet Sizing and Purchase Planning","description":"Size a reusable poultry crate fleet around seasonal peaks: cycle-time math, buy-to-peak vs pooling options, lead times, storage and cost per trip metrics.","url":"https://poultrycrates.com/blog/poultry-crate-seasonal-fleet-sizing-planning.html","datePublished":"2026-12-26","dateModified":"2026-12-26","publisher":{"@type":"Organization","name":"Elipacko USA","url":"https://elipacko.com"}}</script>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:-apple-system,'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a1a1a;line-height:1.75}
+    header{border-bottom:1px solid #e5e5e5;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fff;z-index:100}
+    .brand{font-size:.95rem;font-weight:800;color:#1a1a1a;letter-spacing:-.4px;text-decoration:none}
+    .brand em{color:#d97706;font-style:normal}
+    nav a{color:#555;font-size:.8rem;text-decoration:none;font-weight:500;margin-left:1.4rem}
+    nav a:hover{color:#d97706}
+    .wrap{max-width:740px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+    .post-cat{font-size:.72rem;color:#d97706;font-weight:700;text-transform:uppercase;letter-spacing:.14em;margin-bottom:.6rem}
+    h1{font-size:clamp(1.5rem,3.5vw,2.1rem);font-weight:800;line-height:1.18;margin-bottom:.9rem;color:#0a1628}
+    .byline{font-size:.78rem;color:#aaa;border-bottom:1px solid #eee;padding-bottom:1.1rem;margin-bottom:1.8rem}
+    h2{font-size:1.05rem;font-weight:700;color:#0a1628;margin:2.2rem 0 .6rem}
+    h3{font-size:.96rem;font-weight:700;color:#0a1628;margin:1.6rem 0 .4rem}
+    p{color:#3d3d3d;margin-bottom:1rem;font-size:.97rem}
+    ul,ol{color:#3d3d3d;font-size:.97rem;padding-left:1.5rem;margin-bottom:1rem}
+    li{margin-bottom:.45rem}
+    a{color:#d97706;font-weight:600;text-decoration:none}
+    a:hover{text-decoration:underline}
+    strong{color:#1a1a1a}
+    .cta{background:#fffbf0;border:1.5px solid #d97706;border-radius:8px;padding:1.4rem 1.6rem;margin:2.2rem 0}
+    .cta p{margin-bottom:.4rem;color:#78350f}
+    .cta a{color:#78350f;font-weight:700}
+    footer{border-top:1px solid #eee;padding:2rem 1.5rem;text-align:center;color:#bbb;font-size:.76rem;max-width:740px;margin:0 auto}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">Poultrycrates <em>Guide</em></a>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/blog/index.html">Blog</a>
+    </nav>
+  </header>
+  <div class="wrap">
+    <p class="post-cat">Buying Guide</p>
+    <h1>Seasonal Poultry Crate Fleet Sizing and Purchase Planning</h1>
+    <p class="byline">Poultrycrates Editorial &bull; December 2026</p>
+    <p>Poultry production is seasonal. Holiday demand, weather, grow-out cycles, and processing schedules all change the number of crates needed on any given week. Fleets sized for average demand run short at peak, while fleets sized for peak sit idle for months. This guide gives procurement and logistics teams a practical method for sizing and sourcing <a href="https://elipacko.com/pp-poultry-boxes/">PP poultry crates and boxes from Elipacko</a> around seasonal swings.</p>
+
+<h2>Start with the crate cycle, not annual volume</h2>
+<p>Annual bird counts do not translate directly into fleet size. The key variable is cycle time: how many days a crate takes to move from wash line to farm, to plant, and back to wash. If a crate completes a cycle in four days, one crate can support roughly seven or eight loads per month. Multiply birds per load by trips per month to estimate the number of crates required in circulation, then add buffers for crates in wash, repair, and transit.</p>
+
+<h2>Calculate peak and base requirements</h2>
+<p>Pull at least two years of weekly throughput data if available. Identify the base level that holds for most of the year and the peak level during the busiest four to eight weeks. The gap between them is your seasonal exposure. A simple formula is: required crates = (birds per week ÷ birds per crate) × cycle time in weeks × safety factor. Use a safety factor of ten to twenty percent to cover loss, damage, and delays.</p>
+
+<h2>Options for covering the peak</h2>
+<ul>
+<li><strong>Buy to peak:</strong> Highest capital cost, lowest operational risk. Makes sense if peak lasts many weeks or if crates are used for other products off-season.</li>
+<li><strong>Buy to base, rent or borrow for peak:</strong> Lower capital cost, but availability and quality of rental crates can vary. Confirm hygiene standards and compatibility with your equipment.</li>
+<li><strong>Shorten the cycle:</strong> Faster wash turnaround and tighter return logistics can lift capacity without buying more crates.</li>
+<li><strong>Blend approaches:</strong> Own enough for most of the year, tighten cycle time, and pool the remaining gap.</li>
+</ul>
+
+<h2>Lead time planning</h2>
+<p>Ordering after peak demand begins is too late. Manufacturing, ocean freight, port clearance, and inland delivery can take months. Work backward from the date crates must be in service. Allow time for sample approval if the order includes custom sizes or marking, and add a buffer for customs and inland transit. For many buyers, placing orders six to nine months before peak is a sensible planning horizon, though your actual lead times should be confirmed in writing with the supplier.</p>
+
+<h2>Origin, duty, and cost certainty</h2>
+<p>Seasonal orders are sensitive to landed cost, since a delay or duty change can disrupt a budget that was set months earlier. Elipacko is a US-available direct manufacturer, producing in Thailand and Vietnam, where current antidumping duty treatment is 0%. Custom sizes are available, and FDA-compliant resin is used for food-contact applications. US manufacturing is in development. Ask any supplier for a complete landed cost quote and confirm which terms are fixed and which can change before shipment.</p>
+
+<h2>Storage and off-season handling</h2>
+<p>Idle crates still carry cost. Plan indoor or covered storage if possible, since UV exposure and temperature swings can degrade polypropylene over many months. Nestable or stackable designs reduce storage footprint. Clean and inspect crates before storing them so they are ready for deployment when demand returns. Buyers managing several formats across seasons can also review <a href="https://elipacko.com/agriculture-packaging/">agriculture packaging solutions</a> to consolidate suppliers and storage practices.</p>
+
+<h2>Track the metrics that matter</h2>
+<ol>
+<li>Crate cycle time by lane or customer.</li>
+<li>Loss rate per month and per season.</li>
+<li>Percentage of fleet in wash, repair, and transit at any time.</li>
+<li>Stockout events and their cause.</li>
+<li>Cost per trip, including storage and handling.</li>
+</ol>
+
+<h2>Build the plan into your budget</h2>
+<p>Present leadership with three scenarios: buy to base with pooling, buy to peak, and a blended approach with improved cycle time. Show capital cost, annual operating cost, expected service level, and risk of shortage under each. Decision makers generally respond better to a comparison of cost per trip and shortage exposure than to a single fleet-size recommendation.</p>
+<p>Seasonal planning is an ongoing process. Review actual throughput against forecasts every quarter, update loss assumptions, and adjust purchase timing. A fleet that is right-sized, ordered early, and stored carefully will support peak production without the premium costs of emergency purchases.</p>
+
+  </div>
+  <footer>
+    <p>&copy; 2026 Poultrycrates — Industry guides and packaging information</p>
+  </footer>
+</body>
+</html>
